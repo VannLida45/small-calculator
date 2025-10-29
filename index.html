@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Calculator</title>
+    <link rel="stylesheet" href="./src/output.css" />
+  </head>
+  <body class="bg-pink-300 flex justify-center items-center min-h-screen">
+    <div class="w-[320px] bg-black p-4 rounded-lg">
+      <div
+        id="display"
+        class="bg-gray-700 text-white py-6 rounded-xl text-right text-[25px] overflow-x-auto px-5"
+      >
+        0
+      </div>
+      <div class="mt-2.5 grid grid-cols-4 gap-2.5">
+        <button onclick="clearDisplay()" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          AC
+        </button>
+        <button onclick="deleteLast()" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          ⌫
+        </button>
+        <button onclick="appendOperator('%')" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          %
+        </button>
+        <button onclick="appendOperator('/')" class="bg-orange-500 p-4 text-white rounded-full text-[25px]">
+          ÷
+        </button>
+        <button
+          onclick="appendNum('7')"
+          class="bg-gray-700 p-4 text-white rounded-full text-[25px]"
+        >
+          7
+        </button>
+        <button
+          onclick="appendNum('8')"
+          class="bg-gray-700 p-4 text-white rounded-full text-[25px]"
+        >
+          8
+        </button>
+        <button
+          onclick="appendNum('9')"
+          class="bg-gray-700 p-4 text-white rounded-full text-[25px]"
+        >
+          9
+        </button>
+        <button onclick="appendOperator('*')" class="bg-orange-500 p-4 text-white rounded-full text-[25px]">
+          ×
+        </button>
+        <button
+          onclick="appendNum('4')"
+          class="bg-gray-700 p-4 text-white rounded-full text-[25px]"
+        >
+          4
+        </button>
+        <button onclick="appendNum('5')" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          5
+        </button>
+        <button onclick="appendNum('6')" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          6
+        </button>
+        <button onclick="appendOperator('-')" class="bg-orange-500 p-4 text-white rounded-full text-[25px]">
+          −
+        </button>
+        <button onclick="appendNum('1')" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          1
+        </button>
+        <button onclick="appendNum('2')" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          2
+        </button>
+        <button onclick="appendNum('3')" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          3
+        </button>
+        <button onclick="appendOperator('+')" class="bg-orange-500 p-4 text-white rounded-full text-[25px]">
+          +
+        </button>
+        <button onclick="appendNum('0')"
+          class="bg-gray-700 col-span-2 p-4 text-white rounded-full text-[25px]"
+        >
+          0
+        </button>
+        <button onclick="appendDot()" class="bg-gray-700 p-4 text-white rounded-full text-[25px]">
+          •
+        </button>
+        <button onclick="result()" class="bg-green-500 p-4 text-white rounded-full text-[25px]">
+          =
+        </button>
+      </div>
+    </div>
+
+    <script src="./src/js/script.js"></script>
+  </body>
+</html>
